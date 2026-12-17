@@ -28,7 +28,7 @@ jobs:
 
       - name: Check no local personal paths
         run: |
-          if grep -rn "/Users/" --exclude-dir=.git .; then
+          if grep -rnE "/Users/[A-Za-z0-9._-]+/" --exclude-dir=.git --exclude=ci.yml .; then
             echo "Personal local paths found!"
             exit 1
           fi
