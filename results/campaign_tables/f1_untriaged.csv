@@ -1,0 +1,125 @@
+model,image,bucket,task,verdict,task8,run,distance,pairs,priority
+sonnet,pkgfix3,libreoffice_impress,550ce7e7-747b-495f-b122-acdc4d0b8e54,FAILURE,550ce7e7,./benchmarks/osworld/results/agent_computer_sonnet5_effortmax_pkgfix3_code_official/550ce7e7-747b-495f-b122-acdc4d0b8e54/run_3,,0,no gold pair (adjudicate from the instruction and the screenshot)
+sonnet,pkgfix3,thunderbird,e135df7c-7687-4ac0-a5f0-76b74438b53e,FAILURE,e135df7c,./benchmarks/osworld/results/agent_computer_sonnet5_effortmax_pkgfix3_official/e135df7c-7687-4ac0-a5f0-76b74438b53e/run_4,,0,no gold pair (adjudicate from the instruction and the screenshot)
+astra,pkgfix3,os,3ce045a0-877b-42aa-8d2c-b4a863336ab8,FAILURE,3ce045a0,./benchmarks/osworld/results/agent_computer_gpt6astra_max_codex01534_pkgfix3_code_official/3ce045a0-877b-42aa-8d2c-b4a863336ab8/run_2,,0,no gold pair (adjudicate from the instruction and the screenshot)
+astra,pkgfix3,thunderbird,e135df7c-7687-4ac0-a5f0-76b74438b53e,FAILURE,e135df7c,./benchmarks/osworld/results/agent_computer_gpt6astra_max_codex01534_pkgfix3_official/e135df7c-7687-4ac0-a5f0-76b74438b53e/run_5,,0,no gold pair (adjudicate from the instruction and the screenshot)
+astra,pkgfix3,thunderbird,e135df7c-7687-4ac0-a5f0-76b74438b53e,FAILURE,e135df7c,./benchmarks/osworld/results/agent_computer_gpt6astra_max_codex01534_pkgfix3_e1b2_official/e135df7c-7687-4ac0-a5f0-76b74438b53e/run_5,,0,no gold pair (adjudicate from the instruction and the screenshot)
+astra,pkgfix3,os,a4d98375-215b-4a4d-aee9-3d4370fccc41,SUCCESS,a4d98375,./benchmarks/osworld/results/agent_computer_gpt6astra_max_codex01534_pkgfix3_code_official/a4d98375-215b-4a4d-aee9-3d4370fccc41/run_4,,0,no gold pair (adjudicate from the instruction and the screenshot)
+sonnet,pkgfix3,os,d1acdb87-bb67-4f30-84aa-990e56a09c92,FAILURE,d1acdb87,./benchmarks/osworld/results/agent_computer_sonnet5_effortmax_pkgfix3_official/d1acdb87-bb67-4f30-84aa-990e56a09c92/run_1,36,1,"FAILURE, far from gold"
+sonnet,pkgfix3,libreoffice_writer,88fe4b2d-3040-4c70-9a70-546a47764b48,FAILURE,88fe4b2d,./benchmarks/osworld/results/agent_computer_sonnet5_effortmax_pkgfix3_official/88fe4b2d-3040-4c70-9a70-546a47764b48/run_1,86,1,"FAILURE, far from gold"
+astra,pkgfix3,libreoffice_writer,88fe4b2d-3040-4c70-9a70-546a47764b48,FAILURE,88fe4b2d,./benchmarks/osworld/results/agent_computer_gpt6astra_max_codex01534_pkgfix3_e1b2_official/88fe4b2d-3040-4c70-9a70-546a47764b48/run_3,86,1,"FAILURE, far from gold"
+astra,pkgfix3,libreoffice_writer,88fe4b2d-3040-4c70-9a70-546a47764b48,FAILURE,88fe4b2d,./benchmarks/osworld/results/agent_computer_gpt6astra_max_codex01534_pkgfix3_official/88fe4b2d-3040-4c70-9a70-546a47764b48/run_5,86,1,"FAILURE, far from gold"
+astra,pkgfix3,os,d1acdb87-bb67-4f30-84aa-990e56a09c92,FAILURE,d1acdb87,./benchmarks/osworld/results/agent_computer_gpt6astra_max_codex01534_pkgfix3_official/d1acdb87-bb67-4f30-84aa-990e56a09c92/run_3,104,1,"FAILURE, far from gold"
+astra,pkgfix3,libreoffice_calc,8e116af7-7db7-4e35-a68b-b0939c066c78,FAILURE,8e116af7,./benchmarks/osworld/results/agent_computer_gpt6astra_max_codex01534_pkgfix3_e1b2_official/8e116af7-7db7-4e35-a68b-b0939c066c78/run_1,118,1,"FAILURE, far from gold"
+astra,pkgfix3,libreoffice_impress,f23acfd2-c485-4b7c-a1e7-d4303ddfe864,SUCCESS,f23acfd2,./benchmarks/osworld/results/agent_computer_gpt6astra_max_codex01534_pkgfix3_e1b2_official/f23acfd2-c485-4b7c-a1e7-d4303ddfe864/run_5,9,1,SUCCESS near gold
+sonnet,original,chrome,e1fc0df3-c8b9-4ee7-864c-d0b590d3aa56,FAILURE,e1fc0df3,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,74d5859f-ed66-4d3e-aa0e-93d7a592ce41,FAILURE,74d5859f,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,5990457f-2adb-467b-a4af-5c857c92d762,FAILURE,5990457f,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,f5d96daf-83a8-4c86-9686-bada31fc66ab,FAILURE,f5d96daf,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,da46d875-6b82-4681-9284-653b0c7ae241,FAILURE,da46d875,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,0d8b7de3-e8de-4d86-b9fd-dd2dce58a217,FAILURE,0d8b7de3,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,1704f00f-79e6-43a7-961b-cedd3724d5fd,FAILURE,1704f00f,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,b7895e80-f4d1-4648-bee0-4eb45a6f1fa8,FAILURE,b7895e80,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,da922383-bfa4-4cd3-bbad-6bebab3d7742,FAILURE,da922383,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,cabb3bae-cccb-41bd-9f5d-0f3a9fecd825,FAILURE,cabb3bae,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,6c4c23a1-42a4-43cc-9db1-2f86ff3738cc,FAILURE,6c4c23a1,<EXTERNAL_ARCHIVE>
+sonnet,original,gimp,4c26e3f3-3a14-4d86-b44a-d3cedebbb487,FAILURE,4c26e3f3,<EXTERNAL_ARCHIVE>
+sonnet,original,gimp,7767eef2-56a3-4cea-8c9f-48c070c7d65b,FAILURE,7767eef2,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice calc,4e6fcf72-daf3-439f-a232-c434ce416af6,FAILURE,4e6fcf72,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_calc,881deb30-9549-4583-a841-8270c65f2a17,FAILURE,881deb30,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_calc,1de60575-bb6e-4c3d-9e6a-2fa699f9f197,FAILURE,1de60575,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_calc,3e3fc409-bff3-4905-bf16-c968eee3f807,FAILURE,3e3fc409,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_calc,8e116af7-7db7-4e35-a68b-b0939c066c78,FAILURE,8e116af7,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_impress,9ec204e4-f0a3-42f8-8458-b772a6797cab,FAILURE,9ec204e4,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_impress,a669ef01-ded5-4099-9ea9-25e99b569840,FAILURE,a669ef01,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_impress,550ce7e7-747b-495f-b122-acdc4d0b8e54,FAILURE,550ce7e7,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_impress,ac9bb6cb-1888-43ab-81e4-a98a547918cd,FAILURE,ac9bb6cb,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_writer,f178a4a9-d090-4b56-bc4c-4b72a61a035d,FAILURE,f178a4a9,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_writer,88fe4b2d-3040-4c70-9a70-546a47764b48,FAILURE,88fe4b2d,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_writer,ecc2413d-8a48-416e-a3a2-d30106ca36cb,FAILURE,ecc2413d,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_writer,0e763496-b6bb-4508-a427-fad0b6c3e195,FAILURE,0e763496,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_writer,e528b65e-1107-4b8c-8988-490e4fece599,FAILURE,e528b65e,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_writer,6ada715d-3aae-4a32-a6a7-429b2e43fb93,FAILURE,6ada715d,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_writer,09a37c51-e625-49f4-a514-20a773797a8a,FAILURE,09a37c51,<EXTERNAL_ARCHIVE>
+sonnet,original,os,aad10cd7-9337-4b62-b704-a857848cedf2,FAILURE,aad10cd7,<EXTERNAL_ARCHIVE>
+sonnet,original,os,3a93cae4-ad3e-403e-8c12-65303b271818,FAILURE,3a93cae4,<EXTERNAL_ARCHIVE>
+sonnet,original,os,1f18aa87-af6f-41ef-9853-cdb8f32ebdea,FAILURE,1f18aa87,<EXTERNAL_ARCHIVE>
+sonnet,original,thunderbird,415ef462-bed3-493a-ac36-ca8c6d23bf1b,FAILURE,415ef462,<EXTERNAL_ARCHIVE>
+sonnet,original,vlc,2fe4b718-3bd7-46ec-bdce-b184f5653624,FAILURE,2fe4b718,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,3299584d-8f11-4457-bf4c-ce98f7600250,SUCCESS,3299584d,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,bb5e4c0d-f964-439c-97b6-bdb9747de3f4,SUCCESS,bb5e4c0d,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,82bc8d6a-36eb-4d2d-8801-ef714fb1e55a,SUCCESS,82bc8d6a,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,2ae9ba84-3a0d-4d4c-8338-3a1478dc5fe3,SUCCESS,2ae9ba84,<EXTERNAL_ARCHIVE>
+sonnet,original,chrome,7f52cab9-535c-4835-ac8c-391ee64dc930,SUCCESS,7f52cab9,<EXTERNAL_ARCHIVE>
+sonnet,original,gimp,f723c744-e62c-4ae6-98d1-750d3cd7d79d,SUCCESS,f723c744,<EXTERNAL_ARCHIVE>
+sonnet,original,gimp,77b8ab4d-994f-43ac-8930-8ca087d7c4b4,SUCCESS,77b8ab4d,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice calc,d681960f-7bc3-4286-9913-a8812ba3261a,SUCCESS,d681960f,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice calc,f9584479-3d0d-4c79-affa-9ad7afdd8850,SUCCESS,f9584479,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice calc,eb03d19a-b88d-4de4-8a64-ca0ac66f426b,SUCCESS,eb03d19a,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_calc,7e287123-70ca-47b9-8521-47db09b69b14,SUCCESS,7e287123,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_calc,51719eea-10bc-4246-a428-ac7c433dd4b3,SUCCESS,51719eea,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_calc,26a8440e-c166-4c50-aef4-bfb77314b46b,SUCCESS,26a8440e,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_calc,a01fbce3-2793-461f-ab86-43680ccbae25,SUCCESS,a01fbce3,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_calc,535364ea-05bd-46ea-9937-9f55c68507e8,SUCCESS,535364ea,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_calc,ee9a3c83-f437-4879-8918-be5efbb9fac7,SUCCESS,ee9a3c83,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_impress,778efd0a-153f-4842-9214-f05fc176b877,SUCCESS,778efd0a,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_impress,a097acff-6266-4291-9fbd-137af7ecd439,SUCCESS,a097acff,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_impress,04578141-1d42-4146-b9cf-6fab4ce5fd74,SUCCESS,04578141,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_impress,ce88f674-ab7a-43da-9201-468d38539e4a,SUCCESS,ce88f674,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_impress,4ed5abd0-8b5d-47bd-839f-cacfa15ca37a,SUCCESS,4ed5abd0,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_impress,ed43c15f-00cb-4054-9c95-62c880865d68,SUCCESS,ed43c15f,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_writer,adf5e2c3-64c7-4644-b7b6-d2f0167927e7,SUCCESS,adf5e2c3,<EXTERNAL_ARCHIVE>
+sonnet,original,libreoffice_writer,81c425f5-78f3-4771-afd6-3d2973825947,SUCCESS,81c425f5,<EXTERNAL_ARCHIVE>
+sonnet,original,os,337d318b-aa07-4f4f-b763-89d9a2dd013f,SUCCESS,337d318b,<EXTERNAL_ARCHIVE>
+sonnet,original,os,b337d106-053f-4d37-8da0-7f9c4043a66b,SUCCESS,b337d106,<EXTERNAL_ARCHIVE>
+sonnet,original,os,1f18aa87-af6f-41ef-9853-cdb8f32ebdea,SUCCESS,1f18aa87,<EXTERNAL_ARCHIVE>
+sonnet,original,thunderbird,f5c13cdd-205c-4719-a562-348ae5cd1d91,SUCCESS,f5c13cdd,<EXTERNAL_ARCHIVE>
+astra,original,chrome,1704f00f-79e6-43a7-961b-cedd3724d5fd,FAILURE,1704f00f,<EXTERNAL_ARCHIVE>
+astra,original,chrome,47543840-672a-467d-80df-8f7c3b9788c9,FAILURE,47543840,<EXTERNAL_ARCHIVE>
+astra,original,chrome,9f3f70fc-5afc-4958-a7b7-3bb4fcb01805,FAILURE,9f3f70fc,<EXTERNAL_ARCHIVE>
+astra,original,chrome,9f935cce-0a9f-435f-8007-817732bfc0a5,FAILURE,9f935cce,<EXTERNAL_ARCHIVE>
+astra,original,chrome,f5d96daf-83a8-4c86-9686-bada31fc66ab,FAILURE,f5d96daf,<EXTERNAL_ARCHIVE>
+astra,original,chrome,f79439ad-3ee8-4f99-a518-0eb60e5652b0,FAILURE,f79439ad,<EXTERNAL_ARCHIVE>
+astra,original,chrome,da46d875-6b82-4681-9284-653b0c7ae241,FAILURE,da46d875,<EXTERNAL_ARCHIVE>
+astra,original,chrome,82bc8d6a-36eb-4d2d-8801-ef714fb1e55a,FAILURE,82bc8d6a,<EXTERNAL_ARCHIVE>
+astra,original,chrome,b070486d-e161-459b-aa2b-ef442d973b92,FAILURE,b070486d,<EXTERNAL_ARCHIVE>
+astra,original,chrome,2888b4e6-5b47-4b57-8bf5-c73827890774,FAILURE,2888b4e6,<EXTERNAL_ARCHIVE>
+astra,original,chrome,6c4c23a1-42a4-43cc-9db1-2f86ff3738cc,FAILURE,6c4c23a1,<EXTERNAL_ARCHIVE>
+astra,original,chrome,fc6d8143-9452-4171-9459-7f515143419a,FAILURE,fc6d8143,<EXTERNAL_ARCHIVE>
+astra,original,gimp,a746add2-cab0-4740-ac36-c3769d9bfb46,FAILURE,a746add2,<EXTERNAL_ARCHIVE>
+astra,original,gimp,f723c744-e62c-4ae6-98d1-750d3cd7d79d,FAILURE,f723c744,<EXTERNAL_ARCHIVE>
+astra,original,gimp,72f83cdc-bf76-4531-9a1b-eb893a13f8aa,FAILURE,72f83cdc,<EXTERNAL_ARCHIVE>
+astra,original,gimp,7767eef2-56a3-4cea-8c9f-48c070c7d65b,FAILURE,7767eef2,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice calc,4e6fcf72-daf3-439f-a232-c434ce416af6,FAILURE,4e6fcf72,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_impress,0f84bef9-9790-432e-92b7-eece357603fb,FAILURE,0f84bef9,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_impress,9ec204e4-f0a3-42f8-8458-b772a6797cab,FAILURE,9ec204e4,<EXTERNAL_ARCHIVE>
+astra,original,os,3ce045a0-877b-42aa-8d2c-b4a863336ab8,FAILURE,3ce045a0,<EXTERNAL_ARCHIVE>
+astra,original,os,13584542-872b-42d8-b299-866967b5c3ef,FAILURE,13584542,<EXTERNAL_ARCHIVE>
+astra,original,os,5812b315-e7bd-4265-b51f-863c02174c28,FAILURE,5812b315,<EXTERNAL_ARCHIVE>
+astra,original,chrome,6766f2b8-8a72-417f-a9e5-56fcaa735837,SUCCESS,6766f2b8,<EXTERNAL_ARCHIVE>
+astra,original,chrome,0d8b7de3-e8de-4d86-b9fd-dd2dce58a217,SUCCESS,0d8b7de3,<EXTERNAL_ARCHIVE>
+astra,original,chrome,bb5e4c0d-f964-439c-97b6-bdb9747de3f4,SUCCESS,bb5e4c0d,<EXTERNAL_ARCHIVE>
+astra,original,chrome,af630914-714e-4a24-a7bb-f9af687d3b91,SUCCESS,af630914,<EXTERNAL_ARCHIVE>
+astra,original,chrome,1704f00f-79e6-43a7-961b-cedd3724d5fd,SUCCESS,1704f00f,<EXTERNAL_ARCHIVE>
+astra,original,chrome,47543840-672a-467d-80df-8f7c3b9788c9,SUCCESS,47543840,<EXTERNAL_ARCHIVE>
+astra,original,chrome,7f52cab9-535c-4835-ac8c-391ee64dc930,SUCCESS,7f52cab9,<EXTERNAL_ARCHIVE>
+astra,original,gimp,7a4deb26-d57d-4ea9-9a73-630f66a7b568,SUCCESS,7a4deb26,<EXTERNAL_ARCHIVE>
+astra,original,gimp,f4aec372-4fb0-4df5-a52b-79e0e2a5d6ce,SUCCESS,f4aec372,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice calc,51b11269-2ca8-4b2a-9163-f21758420e78,SUCCESS,51b11269,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice calc,d681960f-7bc3-4286-9913-a8812ba3261a,SUCCESS,d681960f,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice calc,a9f325aa-8c05-4e4f-8341-9e4358565f4f,SUCCESS,a9f325aa,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice calc,7efeb4b1-3d19-4762-b163-63328d66303b,SUCCESS,7efeb4b1,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice calc,7e429b8d-a3f0-4ed0-9b58-08957d00b127,SUCCESS,7e429b8d,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice calc,7a4e4bc8-922c-4c84-865c-25ba34136be1,SUCCESS,7a4e4bc8,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_calc,1954cced-e748-45c4-9c26-9855b97fbc5e,SUCCESS,1954cced,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_calc,0a2e43bf-b26c-4631-a966-af9dfa12c9e5,SUCCESS,0a2e43bf,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_calc,1d17d234-e39d-4ed7-b46f-4417922a4e7c,SUCCESS,1d17d234,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_calc,21df9241-f8d7-4509-b7f1-37e501a823f7,SUCCESS,21df9241,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_calc,347ef137-7eeb-4c80-a3bb-0951f26a8aff,SUCCESS,347ef137,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_calc,1273e544-688f-496b-8d89-3e0f40aa0606,SUCCESS,1273e544,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_calc,1e8df695-bd1b-45b3-b557-e7d599cf7597,SUCCESS,1e8df695,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_impress,a434992a-89df-4577-925c-0c58b747f0f4,SUCCESS,a434992a,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_impress,9ec204e4-f0a3-42f8-8458-b772a6797cab,SUCCESS,9ec204e4,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_impress,08aced46-45a2-48d7-993b-ed3fb5b32302,SUCCESS,08aced46,<EXTERNAL_ARCHIVE>
+astra,original,libreoffice_impress,c59742c0-4323-4b9d-8a02-723c251deaa0,SUCCESS,c59742c0,<EXTERNAL_ARCHIVE>
+astra,original,os,5ced85fc-fa1a-4217-95fd-0fb530545ce2,SUCCESS,5ced85fc,<EXTERNAL_ARCHIVE>

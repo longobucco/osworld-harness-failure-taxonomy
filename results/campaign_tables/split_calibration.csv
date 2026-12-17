@@ -1,0 +1,10 @@
+candidate,tasks,with_room,saturated,passing,no_harm_upper_pct,runs,days,power_f10,power_f20,power_f30,power_f40,sources
+FROZEN out_of_design (219),219,159,60,166,2.26,876,6.1,0.188,0.554,0.879,0.986,"{""astra"": 71, ""sonnet"": 62, ""population"": 86}"
+"R3 not in a set, never read run by run",216,156,60,166,2.26,864,6.0,0.172,0.512,0.836,0.97,"{""astra"": 70, ""sonnet"": 60, ""population"": 86}"
+R2 never a design input,133,88,45,122,3.05,532,3.7,0.049,0.096,0.19,0.314,"{""astra"": 23, ""sonnet"": 44, ""population"": 66}"
+primary_out_of_sample (sensitivity),134,89,45,122,3.05,536,3.7,0.046,0.102,0.206,0.351,"{""astra"": 23, ""sonnet"": 45, ""population"": 66}"
+never_cited (sensitivity),65,40,25,65,5.58,260,1.8,0.02,0.024,0.034,0.046,"{""astra"": 17, ""sonnet"": 8, ""population"": 40}"
+R3 split in half by app -> CONFIRM,110,76,34,83,4.42,440,3.1,0.101,0.283,0.542,0.785,"{""astra"": 34, ""sonnet"": 36, ""population"": 40}"
+DEV tranche 40 -> CONFIRM,176,123,53,135,2.77,704,4.9,0.149,0.435,0.752,0.942,"{""astra"": 62, ""sonnet"": 47, ""population"": 67}"
+DEV tranche 60 -> CONFIRM,156,103,53,121,3.08,624,4.3,0.128,0.383,0.689,0.901,"{""astra"": 60, ""sonnet"": 42, ""population"": 54}"
+DEV tranche 80 -> CONFIRM,136,89,47,106,3.5,544,3.8,0.122,0.322,0.622,0.858,"{""astra"": 55, ""sonnet"": 34, ""population"": 47}"

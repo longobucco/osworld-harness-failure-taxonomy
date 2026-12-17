@@ -1,0 +1,38 @@
+{
+  "about": "V2: E3 (b) calibrated against F1's human labels. Precision is measured only on runs where E3 and the official checker disagree, because that is where the adjudication settles which instrument was right.",
+  "calibrated_on": "2026-11-12",
+  "n_adjudicated": 30,
+  "n_adjudicable": 25,
+  "e3_right": 2,
+  "e3_precision_on_disagreements": 0.08,
+  "excluded": {
+    "broken_task": 3,
+    "not_determinable": 2
+  },
+  "by_evidence_channel": {
+    "True": {
+      "n": 16,
+      "e3_right": 0
+    },
+    "False": {
+      "n": 9,
+      "e3_right": 2
+    },
+    "None": {
+      "n": 0,
+      "e3_right": 0
+    }
+  },
+  "v1_capture_present": 0,
+  "by_image": {
+    "pkgfix3": {
+      "n": 17,
+      "e3_right": 1
+    },
+    "original": {
+      "n": 8,
+      "e3_right": 1
+    }
+  },
+  "limits": "30 labels: every disagreement of the frozen F1 sample, 21 on pkgfix3 and 9 on the original image. The agreement rows of the triage are NOT hand-adjudicated, so this reports precision on disagreements only and no overall accuracy -- assuming the checker right wherever E3 agrees with it would be assuming the very thing F1 exists to test."
+}

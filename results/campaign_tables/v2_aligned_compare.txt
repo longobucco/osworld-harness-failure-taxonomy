@@ -1,0 +1,19 @@
+task       model   official  human                     b           d1           d2
+--------------------------------------------------------------------------------
+347ef137   astra   FAILURE   checker right          done         done         done
+347ef137   sonnet  FAILURE   checker right          done         done         done
+035f41ba   sonnet  FAILURE   checker right          done         done         done
+6f81754e   sonnet  FAILURE   checker right          done         done         done
+035f41ba   astra   SUCCESS   checker right      not_done     not_done     not_done
+42d25c08   astra   SUCCESS   checker right      not_done     not_done     not_done
+5d901039   astra   SUCCESS   checker right      not_done     not_done     not_done
+035f41ba   sonnet  SUCCESS   checker right      not_done     not_done     not_done
+05dd4c1d   sonnet  SUCCESS   checker right      not_done     not_done     not_done
+5d901039   sonnet  SUCCESS   checker right      not_done         done         done
+af23762e   sonnet  SUCCESS   checker right      not_done     not_done     not_done
+
+  b: correct on 0/11 of the adjudicable disagreements (0%)
+  d1: correct on 1/11 of the adjudicable disagreements (9%)
+  d2: correct on 1/11 of the adjudicable disagreements (9%)
+
+  verdicts changed by the aligned view+rules (d2 vs b): 1 of 11

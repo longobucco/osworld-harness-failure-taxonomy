@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this repository or experimental artifacts, please cite this thesis."
+title: "Agentic QA on OSWorld-Verified: Harness Interventions and Measurement Rigor for GPT-6 Astra"
+type: software
+authors:
+  - family-names: Visconti
+    given-names: Luca
+date-released: 2026-12-17
+license: MIT
+keywords:
+  - computer-use-agents
+  - osworld
+  - evaluation-harness
+  - reproducible-research
